@@ -8,7 +8,7 @@ Xiangjie Sui, Jiansheng Ruan, Baoliang Chen
 
 SC² is a training-free method for image quality assessment (IQA). A frozen vision-language model ranks **different versions of the same photo** and uses their visual differences to refine its scoring direction.
 
-![ViT-L/14 initially ranks the blurrier bridge photo B above A. SC² pools visual differences from pairs the model ranks in other scenes, without training or human ratings. The same model then ranks A above B, as viewers do.](docs/figures/ranking-example.png)
+![ViT-L/14 initially favors the blurrier bridge photo B. SC² uses the model’s own scores on other scenes to calibrate its ranking without training, human ratings or pristine references. It then favors A, as viewers do.](docs/figures/ranking-example.png)
 
 *SC² calibrates ViT-L/14 on 600 groups from TID2013. The two bridge photos from KADID-10k are scored independently.*
 
