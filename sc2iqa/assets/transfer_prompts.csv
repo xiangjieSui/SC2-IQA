@@ -1,0 +1,293 @@
+task,dataset,attribute,pair_index,positive,negative
+Scene attributes,Transient Attributes,dirty,1,a photo of a dirty scene.,a photo of a clean scene.
+Scene attributes,Transient Attributes,dirty,2,a webcam image of a dirty scene.,a webcam image of a clean scene.
+Scene attributes,Transient Attributes,dirty,3,an outdoor photograph of a dirty scene.,an outdoor photograph of a clean scene.
+Scene attributes,Transient Attributes,dirty,4,a picture showing a dirty scene.,a picture showing a clean scene.
+Scene attributes,Transient Attributes,daylight,1,a photo of a scene in daylight.,a photo of a scene after dark.
+Scene attributes,Transient Attributes,daylight,2,a webcam image of a scene in daylight.,a webcam image of a scene after dark.
+Scene attributes,Transient Attributes,daylight,3,an outdoor photograph of a scene in daylight.,an outdoor photograph of a scene after dark.
+Scene attributes,Transient Attributes,daylight,4,a picture showing a scene in daylight.,a picture showing a scene after dark.
+Scene attributes,Transient Attributes,night,1,a photo of a scene at night.,a photo of a scene during the day.
+Scene attributes,Transient Attributes,night,2,a webcam image of a scene at night.,a webcam image of a scene during the day.
+Scene attributes,Transient Attributes,night,3,an outdoor photograph of a scene at night.,an outdoor photograph of a scene during the day.
+Scene attributes,Transient Attributes,night,4,a picture showing a scene at night.,a picture showing a scene during the day.
+Scene attributes,Transient Attributes,sunrisesunset,1,a photo of a sunrise or sunset.,a photo of a scene in the middle of the day.
+Scene attributes,Transient Attributes,sunrisesunset,2,a webcam image of a sunrise or sunset.,a webcam image of a scene in the middle of the day.
+Scene attributes,Transient Attributes,sunrisesunset,3,an outdoor photograph of a sunrise or sunset.,an outdoor photograph of a scene in the middle of the day.
+Scene attributes,Transient Attributes,sunrisesunset,4,a picture showing a sunrise or sunset.,a picture showing a scene in the middle of the day.
+Scene attributes,Transient Attributes,dawndusk,1,a photo of a scene at dawn or dusk.,a photo of a scene in full daylight.
+Scene attributes,Transient Attributes,dawndusk,2,a webcam image of a scene at dawn or dusk.,a webcam image of a scene in full daylight.
+Scene attributes,Transient Attributes,dawndusk,3,an outdoor photograph of a scene at dawn or dusk.,an outdoor photograph of a scene in full daylight.
+Scene attributes,Transient Attributes,dawndusk,4,a picture showing a scene at dawn or dusk.,a picture showing a scene in full daylight.
+Scene attributes,Transient Attributes,sunny,1,a photo of a sunny scene.,a photo of an overcast scene.
+Scene attributes,Transient Attributes,sunny,2,a webcam image of a sunny scene.,a webcam image of an overcast scene.
+Scene attributes,Transient Attributes,sunny,3,an outdoor photograph of a sunny scene.,an outdoor photograph of an overcast scene.
+Scene attributes,Transient Attributes,sunny,4,a picture showing a sunny scene.,a picture showing an overcast scene.
+Scene attributes,Transient Attributes,clouds,1,a photo of a cloudy sky.,a photo of a cloudless sky.
+Scene attributes,Transient Attributes,clouds,2,a webcam image of a cloudy sky.,a webcam image of a cloudless sky.
+Scene attributes,Transient Attributes,clouds,3,an outdoor photograph of a cloudy sky.,an outdoor photograph of a cloudless sky.
+Scene attributes,Transient Attributes,clouds,4,a picture showing a cloudy sky.,a picture showing a cloudless sky.
+Scene attributes,Transient Attributes,fog,1,a photo of a foggy scene.,a photo of a scene with clear visibility.
+Scene attributes,Transient Attributes,fog,2,a webcam image of a foggy scene.,a webcam image of a scene with clear visibility.
+Scene attributes,Transient Attributes,fog,3,an outdoor photograph of a foggy scene.,an outdoor photograph of a scene with clear visibility.
+Scene attributes,Transient Attributes,fog,4,a picture showing a foggy scene.,a picture showing a scene with clear visibility.
+Scene attributes,Transient Attributes,storm,1,a photo of stormy weather.,a photo of calm weather.
+Scene attributes,Transient Attributes,storm,2,a webcam image of stormy weather.,a webcam image of calm weather.
+Scene attributes,Transient Attributes,storm,3,an outdoor photograph of stormy weather.,an outdoor photograph of calm weather.
+Scene attributes,Transient Attributes,storm,4,a picture showing stormy weather.,a picture showing calm weather.
+Scene attributes,Transient Attributes,snow,1,a photo of a snow-covered scene.,a photo of a scene with bare ground.
+Scene attributes,Transient Attributes,snow,2,a webcam image of a snow-covered scene.,a webcam image of a scene with bare ground.
+Scene attributes,Transient Attributes,snow,3,an outdoor photograph of a snow-covered scene.,an outdoor photograph of a scene with bare ground.
+Scene attributes,Transient Attributes,snow,4,a picture showing a snow-covered scene.,a picture showing a scene with bare ground.
+Scene attributes,Transient Attributes,warm,1,a photo of a warm day.,a photo of a cold day.
+Scene attributes,Transient Attributes,warm,2,a webcam image of a warm day.,a webcam image of a cold day.
+Scene attributes,Transient Attributes,warm,3,an outdoor photograph of a warm day.,an outdoor photograph of a cold day.
+Scene attributes,Transient Attributes,warm,4,a picture showing a warm day.,a picture showing a cold day.
+Scene attributes,Transient Attributes,cold,1,a photo of a cold day.,a photo of a warm day.
+Scene attributes,Transient Attributes,cold,2,a webcam image of a cold day.,a webcam image of a warm day.
+Scene attributes,Transient Attributes,cold,3,an outdoor photograph of a cold day.,an outdoor photograph of a warm day.
+Scene attributes,Transient Attributes,cold,4,a picture showing a cold day.,a picture showing a warm day.
+Scene attributes,Transient Attributes,busy,1,a photo of a busy place.,a photo of a quiet place.
+Scene attributes,Transient Attributes,busy,2,a webcam image of a busy place.,a webcam image of a quiet place.
+Scene attributes,Transient Attributes,busy,3,an outdoor photograph of a busy place.,an outdoor photograph of a quiet place.
+Scene attributes,Transient Attributes,busy,4,a picture showing a busy place.,a picture showing a quiet place.
+Scene attributes,Transient Attributes,beautiful,1,a photo of a beautiful scene.,a photo of an ugly scene.
+Scene attributes,Transient Attributes,beautiful,2,a webcam image of a beautiful scene.,a webcam image of an ugly scene.
+Scene attributes,Transient Attributes,beautiful,3,an outdoor photograph of a beautiful scene.,an outdoor photograph of an ugly scene.
+Scene attributes,Transient Attributes,beautiful,4,a picture showing a beautiful scene.,a picture showing an ugly scene.
+Scene attributes,Transient Attributes,flowers,1,a photo of a scene with flowers in bloom.,a photo of a scene without flowers.
+Scene attributes,Transient Attributes,flowers,2,a webcam image of a scene with flowers in bloom.,a webcam image of a scene without flowers.
+Scene attributes,Transient Attributes,flowers,3,an outdoor photograph of a scene with flowers in bloom.,an outdoor photograph of a scene without flowers.
+Scene attributes,Transient Attributes,flowers,4,a picture showing a scene with flowers in bloom.,a picture showing a scene without flowers.
+Scene attributes,Transient Attributes,spring,1,a photo of a scene in spring.,a photo of a scene outside of spring.
+Scene attributes,Transient Attributes,spring,2,a webcam image of a scene in spring.,a webcam image of a scene outside of spring.
+Scene attributes,Transient Attributes,spring,3,an outdoor photograph of a scene in spring.,an outdoor photograph of a scene outside of spring.
+Scene attributes,Transient Attributes,spring,4,a picture showing a scene in spring.,a picture showing a scene outside of spring.
+Scene attributes,Transient Attributes,summer,1,a photo of a scene in summer.,a photo of a scene outside of summer.
+Scene attributes,Transient Attributes,summer,2,a webcam image of a scene in summer.,a webcam image of a scene outside of summer.
+Scene attributes,Transient Attributes,summer,3,an outdoor photograph of a scene in summer.,an outdoor photograph of a scene outside of summer.
+Scene attributes,Transient Attributes,summer,4,a picture showing a scene in summer.,a picture showing a scene outside of summer.
+Scene attributes,Transient Attributes,autumn,1,a photo of a scene in autumn.,a photo of a scene outside of autumn.
+Scene attributes,Transient Attributes,autumn,2,a webcam image of a scene in autumn.,a webcam image of a scene outside of autumn.
+Scene attributes,Transient Attributes,autumn,3,an outdoor photograph of a scene in autumn.,an outdoor photograph of a scene outside of autumn.
+Scene attributes,Transient Attributes,autumn,4,a picture showing a scene in autumn.,a picture showing a scene outside of autumn.
+Scene attributes,Transient Attributes,winter,1,a photo of a scene in winter.,a photo of a scene outside of winter.
+Scene attributes,Transient Attributes,winter,2,a webcam image of a scene in winter.,a webcam image of a scene outside of winter.
+Scene attributes,Transient Attributes,winter,3,an outdoor photograph of a scene in winter.,an outdoor photograph of a scene outside of winter.
+Scene attributes,Transient Attributes,winter,4,a picture showing a scene in winter.,a picture showing a scene outside of winter.
+Scene attributes,Transient Attributes,glowing,1,a photo of a glowing scene.,a photo of a dimly lit scene.
+Scene attributes,Transient Attributes,glowing,2,a webcam image of a glowing scene.,a webcam image of a dimly lit scene.
+Scene attributes,Transient Attributes,glowing,3,an outdoor photograph of a glowing scene.,an outdoor photograph of a dimly lit scene.
+Scene attributes,Transient Attributes,glowing,4,a picture showing a glowing scene.,a picture showing a dimly lit scene.
+Scene attributes,Transient Attributes,colorful,1,a photo of a colorful scene.,a photo of a scene with muted colors.
+Scene attributes,Transient Attributes,colorful,2,a webcam image of a colorful scene.,a webcam image of a scene with muted colors.
+Scene attributes,Transient Attributes,colorful,3,an outdoor photograph of a colorful scene.,an outdoor photograph of a scene with muted colors.
+Scene attributes,Transient Attributes,colorful,4,a picture showing a colorful scene.,a picture showing a scene with muted colors.
+Scene attributes,Transient Attributes,dull,1,a photo of a dull scene.,a photo of a vivid scene.
+Scene attributes,Transient Attributes,dull,2,a webcam image of a dull scene.,a webcam image of a vivid scene.
+Scene attributes,Transient Attributes,dull,3,an outdoor photograph of a dull scene.,an outdoor photograph of a vivid scene.
+Scene attributes,Transient Attributes,dull,4,a picture showing a dull scene.,a picture showing a vivid scene.
+Scene attributes,Transient Attributes,rugged,1,a photo of a rugged landscape.,a photo of a smooth landscape.
+Scene attributes,Transient Attributes,rugged,2,a webcam image of a rugged landscape.,a webcam image of a smooth landscape.
+Scene attributes,Transient Attributes,rugged,3,an outdoor photograph of a rugged landscape.,an outdoor photograph of a smooth landscape.
+Scene attributes,Transient Attributes,rugged,4,a picture showing a rugged landscape.,a picture showing a smooth landscape.
+Scene attributes,Transient Attributes,midday,1,a photo of a scene at midday.,a photo of a scene far from noon.
+Scene attributes,Transient Attributes,midday,2,a webcam image of a scene at midday.,a webcam image of a scene far from noon.
+Scene attributes,Transient Attributes,midday,3,an outdoor photograph of a scene at midday.,an outdoor photograph of a scene far from noon.
+Scene attributes,Transient Attributes,midday,4,a picture showing a scene at midday.,a picture showing a scene far from noon.
+Scene attributes,Transient Attributes,dark,1,a photo of a dark scene.,a photo of a bright scene.
+Scene attributes,Transient Attributes,dark,2,a webcam image of a dark scene.,a webcam image of a bright scene.
+Scene attributes,Transient Attributes,dark,3,an outdoor photograph of a dark scene.,an outdoor photograph of a bright scene.
+Scene attributes,Transient Attributes,dark,4,a picture showing a dark scene.,a picture showing a bright scene.
+Scene attributes,Transient Attributes,bright,1,a photo of a bright scene.,a photo of a dark scene.
+Scene attributes,Transient Attributes,bright,2,a webcam image of a bright scene.,a webcam image of a dark scene.
+Scene attributes,Transient Attributes,bright,3,an outdoor photograph of a bright scene.,an outdoor photograph of a dark scene.
+Scene attributes,Transient Attributes,bright,4,a picture showing a bright scene.,a picture showing a dark scene.
+Scene attributes,Transient Attributes,dry,1,a photo of a dry scene.,a photo of a wet scene.
+Scene attributes,Transient Attributes,dry,2,a webcam image of a dry scene.,a webcam image of a wet scene.
+Scene attributes,Transient Attributes,dry,3,an outdoor photograph of a dry scene.,an outdoor photograph of a wet scene.
+Scene attributes,Transient Attributes,dry,4,a picture showing a dry scene.,a picture showing a wet scene.
+Scene attributes,Transient Attributes,moist,1,a photo of a damp scene.,a photo of a dry scene.
+Scene attributes,Transient Attributes,moist,2,a webcam image of a damp scene.,a webcam image of a dry scene.
+Scene attributes,Transient Attributes,moist,3,an outdoor photograph of a damp scene.,an outdoor photograph of a dry scene.
+Scene attributes,Transient Attributes,moist,4,a picture showing a damp scene.,a picture showing a dry scene.
+Scene attributes,Transient Attributes,windy,1,a photo of a windy day.,a photo of a still day.
+Scene attributes,Transient Attributes,windy,2,a webcam image of a windy day.,a webcam image of a still day.
+Scene attributes,Transient Attributes,windy,3,an outdoor photograph of a windy day.,an outdoor photograph of a still day.
+Scene attributes,Transient Attributes,windy,4,a picture showing a windy day.,a picture showing a still day.
+Scene attributes,Transient Attributes,rain,1,a photo of a rainy scene.,a photo of a scene in dry weather.
+Scene attributes,Transient Attributes,rain,2,a webcam image of a rainy scene.,a webcam image of a scene in dry weather.
+Scene attributes,Transient Attributes,rain,3,an outdoor photograph of a rainy scene.,an outdoor photograph of a scene in dry weather.
+Scene attributes,Transient Attributes,rain,4,a picture showing a rainy scene.,a picture showing a scene in dry weather.
+Scene attributes,Transient Attributes,ice,1,a photo of an icy scene.,a photo of an ice-free scene.
+Scene attributes,Transient Attributes,ice,2,a webcam image of an icy scene.,a webcam image of an ice-free scene.
+Scene attributes,Transient Attributes,ice,3,an outdoor photograph of an icy scene.,an outdoor photograph of an ice-free scene.
+Scene attributes,Transient Attributes,ice,4,a picture showing an icy scene.,a picture showing an ice-free scene.
+Scene attributes,Transient Attributes,cluttered,1,a photo of a cluttered scene.,a photo of an uncluttered scene.
+Scene attributes,Transient Attributes,cluttered,2,a webcam image of a cluttered scene.,a webcam image of an uncluttered scene.
+Scene attributes,Transient Attributes,cluttered,3,an outdoor photograph of a cluttered scene.,an outdoor photograph of an uncluttered scene.
+Scene attributes,Transient Attributes,cluttered,4,a picture showing a cluttered scene.,a picture showing an uncluttered scene.
+Scene attributes,Transient Attributes,soothing,1,a photo of a soothing scene.,a photo of an unsettling scene.
+Scene attributes,Transient Attributes,soothing,2,a webcam image of a soothing scene.,a webcam image of an unsettling scene.
+Scene attributes,Transient Attributes,soothing,3,an outdoor photograph of a soothing scene.,an outdoor photograph of an unsettling scene.
+Scene attributes,Transient Attributes,soothing,4,a picture showing a soothing scene.,a picture showing an unsettling scene.
+Scene attributes,Transient Attributes,stressful,1,a photo of a stressful scene.,a photo of a relaxing scene.
+Scene attributes,Transient Attributes,stressful,2,a webcam image of a stressful scene.,a webcam image of a relaxing scene.
+Scene attributes,Transient Attributes,stressful,3,an outdoor photograph of a stressful scene.,an outdoor photograph of a relaxing scene.
+Scene attributes,Transient Attributes,stressful,4,a picture showing a stressful scene.,a picture showing a relaxing scene.
+Scene attributes,Transient Attributes,exciting,1,a photo of an exciting scene.,a photo of a boring scene.
+Scene attributes,Transient Attributes,exciting,2,a webcam image of an exciting scene.,a webcam image of a boring scene.
+Scene attributes,Transient Attributes,exciting,3,an outdoor photograph of an exciting scene.,an outdoor photograph of a boring scene.
+Scene attributes,Transient Attributes,exciting,4,a picture showing an exciting scene.,a picture showing a boring scene.
+Scene attributes,Transient Attributes,sentimental,1,a photo of a sentimental scene.,a photo of an unemotional scene.
+Scene attributes,Transient Attributes,sentimental,2,a webcam image of a sentimental scene.,a webcam image of an unemotional scene.
+Scene attributes,Transient Attributes,sentimental,3,an outdoor photograph of a sentimental scene.,an outdoor photograph of an unemotional scene.
+Scene attributes,Transient Attributes,sentimental,4,a picture showing a sentimental scene.,a picture showing an unemotional scene.
+Scene attributes,Transient Attributes,mysterious,1,a photo of a mysterious scene.,a photo of an ordinary scene.
+Scene attributes,Transient Attributes,mysterious,2,a webcam image of a mysterious scene.,a webcam image of an ordinary scene.
+Scene attributes,Transient Attributes,mysterious,3,an outdoor photograph of a mysterious scene.,an outdoor photograph of an ordinary scene.
+Scene attributes,Transient Attributes,mysterious,4,a picture showing a mysterious scene.,a picture showing an ordinary scene.
+Scene attributes,Transient Attributes,boring,1,a photo of a boring scene.,a photo of an exciting scene.
+Scene attributes,Transient Attributes,boring,2,a webcam image of a boring scene.,a webcam image of an exciting scene.
+Scene attributes,Transient Attributes,boring,3,an outdoor photograph of a boring scene.,an outdoor photograph of an exciting scene.
+Scene attributes,Transient Attributes,boring,4,a picture showing a boring scene.,a picture showing an exciting scene.
+Scene attributes,Transient Attributes,gloomy,1,a photo of a gloomy scene.,a photo of a cheerful scene.
+Scene attributes,Transient Attributes,gloomy,2,a webcam image of a gloomy scene.,a webcam image of a cheerful scene.
+Scene attributes,Transient Attributes,gloomy,3,an outdoor photograph of a gloomy scene.,an outdoor photograph of a cheerful scene.
+Scene attributes,Transient Attributes,gloomy,4,a picture showing a gloomy scene.,a picture showing a cheerful scene.
+Scene attributes,Transient Attributes,lush,1,a photo of lush vegetation.,a photo of sparse vegetation.
+Scene attributes,Transient Attributes,lush,2,a webcam image of lush vegetation.,a webcam image of sparse vegetation.
+Scene attributes,Transient Attributes,lush,3,an outdoor photograph of lush vegetation.,an outdoor photograph of sparse vegetation.
+Scene attributes,Transient Attributes,lush,4,a picture showing lush vegetation.,a picture showing sparse vegetation.
+Scene attributes,SUN Attributes,sailing/ boating,1,a scene with sailing/ boating,a scene without sailing/ boating
+Scene attributes,SUN Attributes,driving,1,a scene with driving,a scene without driving
+Scene attributes,SUN Attributes,biking,1,a scene with biking,a scene without biking
+Scene attributes,SUN Attributes,transporting things or people,1,a scene with transporting things or people,a scene without transporting things or people
+Scene attributes,SUN Attributes,sunbathing,1,a scene with sunbathing,a scene without sunbathing
+Scene attributes,SUN Attributes,vacationing/ touring,1,a scene with vacationing/ touring,a scene without vacationing/ touring
+Scene attributes,SUN Attributes,hiking,1,a scene with hiking,a scene without hiking
+Scene attributes,SUN Attributes,climbing,1,a scene with climbing,a scene without climbing
+Scene attributes,SUN Attributes,camping,1,a scene with camping,a scene without camping
+Scene attributes,SUN Attributes,reading,1,a scene with reading,a scene without reading
+Scene attributes,SUN Attributes,studying/ learning,1,a scene with studying/ learning,a scene without studying/ learning
+Scene attributes,SUN Attributes,teaching/ training,1,a scene with teaching/ training,a scene without teaching/ training
+Scene attributes,SUN Attributes,research,1,a scene with research,a scene without research
+Scene attributes,SUN Attributes,diving,1,a scene with diving,a scene without diving
+Scene attributes,SUN Attributes,swimming,1,a scene with swimming,a scene without swimming
+Scene attributes,SUN Attributes,bathing,1,a scene with bathing,a scene without bathing
+Scene attributes,SUN Attributes,eating,1,a scene with eating,a scene without eating
+Scene attributes,SUN Attributes,cleaning,1,a scene with cleaning,a scene without cleaning
+Scene attributes,SUN Attributes,socializing,1,a scene with socializing,a scene without socializing
+Scene attributes,SUN Attributes,congregating,1,a scene with congregating,a scene without congregating
+Scene attributes,SUN Attributes,waiting in line/ queuing,1,a scene with waiting in line/ queuing,a scene without waiting in line/ queuing
+Scene attributes,SUN Attributes,competing,1,a scene with competing,a scene without competing
+Scene attributes,SUN Attributes,sports,1,a scene with sports,a scene without sports
+Scene attributes,SUN Attributes,exercise,1,a scene with exercise,a scene without exercise
+Scene attributes,SUN Attributes,playing,1,a scene with playing,a scene without playing
+Scene attributes,SUN Attributes,gaming,1,a scene with gaming,a scene without gaming
+Scene attributes,SUN Attributes,spectating/ being in an audience,1,a scene with spectating/ being in an audience,a scene without spectating/ being in an audience
+Scene attributes,SUN Attributes,farming,1,a scene with farming,a scene without farming
+Scene attributes,SUN Attributes,constructing/ building,1,a scene with constructing/ building,a scene without constructing/ building
+Scene attributes,SUN Attributes,shopping,1,a scene with shopping,a scene without shopping
+Scene attributes,SUN Attributes,medical activity,1,a scene with medical activity,a scene without medical activity
+Scene attributes,SUN Attributes,working,1,a scene with working,a scene without working
+Scene attributes,SUN Attributes,using tools,1,a scene with using tools,a scene without using tools
+Scene attributes,SUN Attributes,digging,1,a scene with digging,a scene without digging
+Scene attributes,SUN Attributes,conducting business,1,a scene with conducting business,a scene without conducting business
+Scene attributes,SUN Attributes,praying,1,a scene with praying,a scene without praying
+Scene attributes,SUN Attributes,fencing,1,a scene with fencing,a scene without fencing
+Scene attributes,SUN Attributes,railing,1,a scene with railing,a scene without railing
+Scene attributes,SUN Attributes,wire,1,a scene with wire,a scene without wire
+Scene attributes,SUN Attributes,railroad,1,a scene with railroad,a scene without railroad
+Scene attributes,SUN Attributes,trees,1,a scene with trees,a scene without trees
+Scene attributes,SUN Attributes,grass,1,a scene with grass,a scene without grass
+Scene attributes,SUN Attributes,vegetation,1,a scene with vegetation,a scene without vegetation
+Scene attributes,SUN Attributes,shrubbery,1,a scene with shrubbery,a scene without shrubbery
+Scene attributes,SUN Attributes,foliage,1,a scene with foliage,a scene without foliage
+Scene attributes,SUN Attributes,leaves,1,a scene with leaves,a scene without leaves
+Scene attributes,SUN Attributes,flowers,1,a scene with flowers,a scene without flowers
+Scene attributes,SUN Attributes,asphalt,1,a scene with asphalt,a scene without asphalt
+Scene attributes,SUN Attributes,pavement,1,a scene with pavement,a scene without pavement
+Scene attributes,SUN Attributes,shingles,1,a scene with shingles,a scene without shingles
+Scene attributes,SUN Attributes,carpet,1,a scene with carpet,a scene without carpet
+Scene attributes,SUN Attributes,brick,1,a scene with brick,a scene without brick
+Scene attributes,SUN Attributes,tiles,1,a scene with tiles,a scene without tiles
+Scene attributes,SUN Attributes,concrete,1,a scene with concrete,a scene without concrete
+Scene attributes,SUN Attributes,metal,1,a scene with metal,a scene without metal
+Scene attributes,SUN Attributes,paper,1,a scene with paper,a scene without paper
+Scene attributes,SUN Attributes,wood (not part of a tree),1,a scene with wood (not part of a tree),a scene without wood (not part of a tree)
+Scene attributes,SUN Attributes,vinyl/ linoleum,1,a scene with vinyl/ linoleum,a scene without vinyl/ linoleum
+Scene attributes,SUN Attributes,rubber/ plastic,1,a scene with rubber/ plastic,a scene without rubber/ plastic
+Scene attributes,SUN Attributes,cloth,1,a scene with cloth,a scene without cloth
+Scene attributes,SUN Attributes,sand,1,a scene with sand,a scene without sand
+Scene attributes,SUN Attributes,rock/stone,1,a scene with rock/stone,a scene without rock/stone
+Scene attributes,SUN Attributes,dirt/soil,1,a scene with dirt/soil,a scene without dirt/soil
+Scene attributes,SUN Attributes,marble,1,a scene with marble,a scene without marble
+Scene attributes,SUN Attributes,glass,1,a scene with glass,a scene without glass
+Scene attributes,SUN Attributes,waves/ surf,1,a scene with waves/ surf,a scene without waves/ surf
+Scene attributes,SUN Attributes,ocean,1,a scene with ocean,a scene without ocean
+Scene attributes,SUN Attributes,running water,1,a scene with running water,a scene without running water
+Scene attributes,SUN Attributes,still water,1,a scene with still water,a scene without still water
+Scene attributes,SUN Attributes,ice,1,a scene with ice,a scene without ice
+Scene attributes,SUN Attributes,snow,1,a scene with snow,a scene without snow
+Scene attributes,SUN Attributes,clouds,1,a scene with clouds,a scene without clouds
+Scene attributes,SUN Attributes,smoke,1,a scene with smoke,a scene without smoke
+Scene attributes,SUN Attributes,fire,1,a scene with fire,a scene without fire
+Scene attributes,SUN Attributes,natural light,1,a scene with natural light,a scene without natural light
+Scene attributes,SUN Attributes,direct sun/sunny,1,a scene with direct sun/sunny,a scene without direct sun/sunny
+Scene attributes,SUN Attributes,electric/indoor lighting,1,a scene with electric/indoor lighting,a scene without electric/indoor lighting
+Scene attributes,SUN Attributes,aged/ worn,1,a scene with aged/ worn,a scene without aged/ worn
+Scene attributes,SUN Attributes,glossy,1,a scene with glossy,a scene without glossy
+Scene attributes,SUN Attributes,matte,1,a scene with matte,a scene without matte
+Scene attributes,SUN Attributes,sterile,1,a scene with sterile,a scene without sterile
+Scene attributes,SUN Attributes,moist/ damp,1,a scene with moist/ damp,a scene without moist/ damp
+Scene attributes,SUN Attributes,dry,1,a scene with dry,a scene without dry
+Scene attributes,SUN Attributes,dirty,1,a scene with dirty,a scene without dirty
+Scene attributes,SUN Attributes,rusty,1,a scene with rusty,a scene without rusty
+Scene attributes,SUN Attributes,warm,1,a scene with warm,a scene without warm
+Scene attributes,SUN Attributes,cold,1,a scene with cold,a scene without cold
+Scene attributes,SUN Attributes,natural,1,a scene with natural,a scene without natural
+Scene attributes,SUN Attributes,man-made,1,a scene with man-made,a scene without man-made
+Scene attributes,SUN Attributes,open area,1,a scene with open area,a scene without open area
+Scene attributes,SUN Attributes,semi-enclosed area,1,a scene with semi-enclosed area,a scene without semi-enclosed area
+Scene attributes,SUN Attributes,enclosed area,1,a scene with enclosed area,a scene without enclosed area
+Scene attributes,SUN Attributes,far-away horizon,1,a scene with far-away horizon,a scene without far-away horizon
+Scene attributes,SUN Attributes,no horizon,1,a scene with no horizon,a scene without no horizon
+Scene attributes,SUN Attributes,rugged scene,1,a scene with rugged scene,a scene without rugged scene
+Scene attributes,SUN Attributes,mostly vertical components,1,a scene with mostly vertical components,a scene without mostly vertical components
+Scene attributes,SUN Attributes,mostly horizontal components,1,a scene with mostly horizontal components,a scene without mostly horizontal components
+Scene attributes,SUN Attributes,symmetrical,1,a scene with symmetrical,a scene without symmetrical
+Scene attributes,SUN Attributes,cluttered space,1,a scene with cluttered space,a scene without cluttered space
+Scene attributes,SUN Attributes,scary,1,a scene with scary,a scene without scary
+Scene attributes,SUN Attributes,soothing,1,a scene with soothing,a scene without soothing
+Scene attributes,SUN Attributes,stressful,1,a scene with stressful,a scene without stressful
+Shoe attributes,WhittleSearch,pointy,1,a photo of pointy shoes,a photo of round-toed shoes
+Shoe attributes,WhittleSearch,open,1,a photo of open shoes,a photo of closed shoes
+Shoe attributes,WhittleSearch,brightly colored,1,a photo of brightly colored shoes,a photo of dark colored shoes
+Shoe attributes,WhittleSearch,ornamented,1,a photo of ornamented shoes,a photo of plain shoes
+Shoe attributes,WhittleSearch,shiny,1,a photo of shiny shoes,a photo of matte shoes
+Shoe attributes,WhittleSearch,high-heeled,1,a photo of high-heeled shoes,a photo of flat shoes
+Shoe attributes,WhittleSearch,tall,1,a photo of tall shoes,a photo of short shoes
+Shoe attributes,WhittleSearch,formal,1,a photo of formal shoes,a photo of casual shoes
+Shoe attributes,WhittleSearch,sporty,1,a photo of sporty shoes,a photo of dressy shoes
+Shoe attributes,WhittleSearch,feminine,1,a photo of feminine shoes,a photo of masculine shoes
+Shoe attributes,UT-Zappos50K,open,1,a photo of open shoes,a photo of closed shoes
+Shoe attributes,UT-Zappos50K,pointy,1,a photo of pointy shoes,a photo of round-toed shoes
+Shoe attributes,UT-Zappos50K,sporty,1,a photo of sporty shoes,a photo of dressy shoes
+Shoe attributes,UT-Zappos50K,comfortable,1,a photo of comfortable shoes,a photo of uncomfortable shoes
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,1,an image with many dots,an image with few dots
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,2,a picture of many dots,a picture of few dots
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,3,an image with many shapes,an image with few shapes
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,4,a picture of many shapes,a picture of few shapes
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,5,an image with many objects,an image with few objects
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,6,a picture of many objects,a picture of few objects
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,7,an image with many items,an image with few items
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,8,a picture of many items,a picture of few items
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,9,an image with many marks,an image with few marks
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,10,a picture of many marks,a picture of few marks
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,11,an image with many symbols,an image with few symbols
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,12,a picture of many symbols,a picture of few symbols
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,13,an image with many spots,an image with few spots
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,14,a picture of many spots,a picture of few spots
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,15,an image with many elements,an image with few elements
+Counting,Controlled shapes / CountBench / CARPK / FSC147,number,16,a picture of many elements,a picture of few elements

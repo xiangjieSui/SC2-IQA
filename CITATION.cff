@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use SC² in your research, please cite the paper below."
+title: "SC²: Self-Calibration by Comparison"
+type: software
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/xiangjieSui/SC2-IQA"
+authors:
+  - given-names: Xiangjie
+    family-names: Sui
+  - given-names: Jiansheng
+    family-names: Ruan
+  - given-names: Baoliang
+    family-names: Chen
+preferred-citation:
+  type: unpublished
+  title: "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?"
+  year: 2026
+  authors:
+    - given-names: Xiangjie
+      family-names: Sui
+    - given-names: Jiansheng
+      family-names: Ruan
+    - given-names: Baoliang
+      family-names: Chen

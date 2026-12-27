@@ -1,0 +1,22 @@
+pool	name	first	second
+TorchMetrics16	quality	Good photo.	Bad photo.
+TorchMetrics16	brightness	Bright photo.	Dark photo.
+TorchMetrics16	noisiness	Clean photo.	Noisy photo.
+TorchMetrics16	colorfullness	Colorful photo.	Dull photo.
+TorchMetrics16	sharpness	Sharp photo.	Blurry photo.
+TorchMetrics16	contrast	High contrast photo.	Low contrast photo.
+TorchMetrics16	complexity	Complex photo.	Simple photo.
+TorchMetrics16	natural	Natural photo.	Synthetic photo.
+TorchMetrics16	happy	Happy photo.	Sad photo.
+TorchMetrics16	scary	Scary photo.	Peaceful photo.
+TorchMetrics16	new	New photo.	Old photo.
+TorchMetrics16	warm	Warm photo.	Cold photo.
+TorchMetrics16	real	Real photo.	Abstract photo.
+TorchMetrics16	beautiful	Beautiful photo.	Ugly photo.
+TorchMetrics16	lonely	Lonely photo.	Sociable photo.
+TorchMetrics16	relaxing	Relaxing photo.	Stressful photo.
+PyIQA5	pair1	Good image	bad image
+PyIQA5	pair2	Sharp image	blurry image
+PyIQA5	pair3	sharp edges	blurry edges
+PyIQA5	pair4	High resolution image	low resolution image
+PyIQA5	pair5	Noise-free image	noisy image

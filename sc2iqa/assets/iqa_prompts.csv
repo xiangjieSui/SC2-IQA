@@ -1,0 +1,17 @@
+category,positive,negative
+Integrity and naturalness,a clean smooth photo,a blotchy corrupted photo
+Sharpness and detail,a clear appealing photo,a blurry unappealing photo
+General quality,a good photo,a bad photo
+Photography and processing,a well-restored photo,a poorly-restored photo
+Photography and processing,a well-exposed photo,a poorly-exposed photo
+Photography and processing,a well-composed photo,a poorly-composed photo
+Integrity and naturalness,an intact clean photo,a damaged degraded photo
+Photography and processing,a photo with clean upscaling,a photo with blurry upscaling artifacts
+Sharpness and detail,a crisp high-quality photo,a blurry low-quality photo
+General quality,a great photo,a terrible photo
+General quality,an excellent photo,a poor photo
+Integrity and naturalness,a clean intact photo,a glitchy corrupted photo
+Sharpness and detail,a crisp high-res photo,a pixelated low-res photo
+Sharpness and detail,an in-focus photo,a blurry photo
+Sharpness and detail,a steady sharp photo,a shaky blurred photo
+Integrity and naturalness,a natural crisp photo,an artificial degraded photo
