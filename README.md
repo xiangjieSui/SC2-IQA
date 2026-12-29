@@ -203,14 +203,16 @@ The SC² code is released under the [MIT License](LICENSE). The paper, its figur
 
 ## Citation
 
-If you use SC² in your research, please cite the [paper](docs/SC2-arXiv.pdf):
+If you use SC² in your research, please cite the [paper on arXiv](https://arxiv.org/abs/2612.43536):
 
 ```bibtex
-@unpublished{sui2026sc2,
-  title  = {Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?},
-  author = {Sui, Xiangjie and Ruan, Jiansheng and Chen, Baoliang},
-  year   = {2026},
-  note   = {Preprint},
-  url    = {https://github.com/xiangjieSui/SC2-IQA}
+@misc{sui2026frozenvisionlanguagemodelsimprove,
+  title         = {Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?},
+  author        = {Xiangjie Sui and Jiansheng Ruan and Baoliang Chen},
+  year          = {2026},
+  eprint        = {2612.43536},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.43536},
 }
 ```

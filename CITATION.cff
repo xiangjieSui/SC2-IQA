@@ -13,8 +13,11 @@ authors:
   - given-names: Baoliang
     family-names: Chen
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?"
+  journal: "arXiv preprint arXiv:2612.43536"
+  doi: "10.48550/arXiv.2612.43536"
+  url: "https://arxiv.org/abs/2612.43536"
   year: 2026
   authors:
     - given-names: Xiangjie
