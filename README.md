@@ -72,11 +72,11 @@ The score gap captures only the change along the text direction. Pooling the **f
 
 For each of the [16 prompt pairs](sc2iqa/assets/iqa_prompts.csv), subtract the negative text embedding from the positive one and normalize the difference. Normalize the sum of these unit vectors to obtain $t$. In group $c$, let $d_c$ be the feature of the highest-scoring image minus that of the lowest.
 
-$$
+```math
 m = \frac{\sum_c d_c}{\sum_c \lVert d_c\rVert_2},
 \qquad v = \frac{t+m}{\lVert t+m\rVert_2},
 \qquad Q(x) = f(x)^\top v.
-$$
+```
 
 We do **not** normalize $m$ before adding it to $t$. Differences that disagree partially cancel, reducing the size of the correction. If all differences vanish, the direction stays unchanged.
 
